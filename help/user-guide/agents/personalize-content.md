@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -85,7 +85,7 @@ _Content Personalization_ スキルは、メールをペルソナベースのデ
 
 1. **件名や本文セクションなど、パーソナライズするセクション**&#x200B;を選択し、生成されたバリエーションを確認します。
 
-   バリエーションが適切に表示されない場合は再生成します。 ペルソナコホートの数は固定されていません。 ターゲットグループとデータによって異なります。
+   適切でない場合は、バリエーションを再生成します。 ペルソナコホートの数は固定されていません。 ターゲットグループとデータによって異なります。
 
 1. **電子メールを保存**。
 
@@ -135,7 +135,7 @@ _分析_ ツールは、下書きメールでのみ使用できます。 メー�
 
 1. **生成されたバリエーションを確認します。**
 
-   また、CXO （顧客体験管理）など、業種によって大きな違いがあります。 [!DNL Coworker]さんが、件名、見出し、本文、および&#x200B;**[!UICONTROL プレビュー]** オプションを含む、**[!UICONTROL パーソナライズされたバリエーション]** グリッド、ペルソナコホートごとに1枚のカードを提示します。
+   また、CXOは、ヘルスケアや金融サービスなどの業界ごとに異なります。 [!DNL Coworker]さんが、件名、見出し、本文、および&#x200B;**[!UICONTROL プレビュー]** オプションを含む、**[!UICONTROL パーソナライズされたバリエーション]** グリッド、ペルソナコホートごとに1枚のカードを提示します。
 
    カード上の&#x200B;_情報_ アイコンを選択すると、そのバリエーションのinsight（そのベースとなるペルソナと、その情報を提供したエンゲージメント insight）が表示され、必要に応じてバリエーションが再生成されます。
 
@@ -147,15 +147,39 @@ _分析_ ツールは、下書きメールでのみ使用できます。 メー�
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## ジャーニーの出力と使用状況を保存 {#saved-output}
+## ジャーニーで保存された出力を使用 {#saved-output}
 
 どのフローから開始しても、パーソナライゼーションは、AI ライブラリに保存された&#x200B;_AI パーソナライズされた電子メール_&#x200B;を1通だけ生成します。 このメールには、ペルソナがキーを設定した[条件付きコンテンツ &#x200B;](../content/conditional-content.md) ブロックが含まれています。 セクションを編集するには、[&#x200B; ビジュアルデザインスペース &#x200B;](../content/email-authoring.md)でセクションを開き、各ペルソナ鍵ブロックがどのように解決するかをプレビューするには、**[!UICONTROL コンテンツをシミュレート]**&#x200B;します。
 
-ジャーニーでメールを使用するには、[&#x200B; メール送信ノード &#x200B;](../marketing/action-nodes.md)を追加し、**[!UICONTROL AIによってパーソナライズされたメールを使用]**&#x200B;を選択します。
+AIを活用してパーソナライズされた電子メールを、プログラムツリーからの電子メールとは異なる方法でジャーニーに追加できます。 _メールを送信_ ノード内のAI ライブラリから選択し、チャネル設定を設定すると、ジャーニーを公開するときに公開されます。
 
-![&#x200B; アクションを実行 – メールを送信 – AIでパーソナライズされたメールを使用](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. ジャーニーキャンバスで、[_アクションを実行_ ノード &#x200B;](../marketing/action-nodes.md#add-an-action-node)を選択または追加し、**[!UICONTROL アクションを選択]**&#x200B;を&#x200B;**[!UICONTROL 電子メールを送信]**&#x200B;に設定します。
 
-次に、保存されたメールを選択します。 通常どおり、設定ルールとビジネスルールをノードに適用します。
+1. _[!UICONTROL メールソース]_&#x200B;で、**[!UICONTROL AIでパーソナライズされたメールを使用]**&#x200B;を選択し、**[!UICONTROL メールを選択]**&#x200B;をクリックします。
+
+   ![&#x200B; アクションを実行 – メールを送信 – AIでパーソナライズされたメールを使用](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. _[!UICONTROL AIで生成された電子メールを選択]_ ダイアログで、目的の電子メールのチェックボックスを選択し、**[!UICONTROL 選択]**&#x200B;をクリックします。
+
+   ダイアログには、AI ライブラリに保存されたメールが一覧表示されます。
+
+   ![AIが生成した電子メールダイアログを選択](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. ノードのプロパティで、**[!UICONTROL メールを編集]**&#x200B;をクリックします。
+
+   ノードにメール名が表示され、まだ公開されていないため、メールがプログラムツリーのジャーニーの下に赤いアイコンで表示されるようになりました。
+
+1. 「**[!UICONTROL アクション]**」タブで、**[!UICONTROL 電子メールチャネル設定]**&#x200B;を選択します。
+
+   この設定は、ジャーニーを公開する前に必要です。
+
+   ![&#x200B; メールチャネル設定と、プログラムツリーのジャーニーの下にある未公開のメールを含む「アクション」タブ &#x200B;](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. ジャーニーに戻り、[公開](../marketing/person-journeys.md#publish)します。
+
+ジャーニーが公開されると、AIによってパーソナライズされた電子メールが公開され、プログラムツリーのジャーニーの下のアイコンが赤から緑に変わります。 アイコンがすぐに変更されない場合は、プログラムツリーを更新します。
+
+ジャーニーが公開された後に![緑色の電子メールアイコンが表示される](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## 実行時の動作 {#run-time-behavior}
 
