@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 43b1b5ba8415d7a7f3291c12c3db4cc333b673c4
 workflow-type: tm+mt
-source-wordcount: 1464
+source-wordcount: '1464'
 ht-degree: 1%
-
 ---
-
 # プログラム用オーディエンスの作成
 
 [!DNL Adobe Marketo Optimizer]では、[_ユーザーリスト_](../audiences/people-lists.md)&#x200B;がユーザージャーニーのオーディエンスを定義します。これは、自動的に更新される動的フィルターベースのリストか、固定メンバーシップを持つ静的リストのいずれかです。 [&#x200B; チャットインターフェイス &#x200B;](./chat-interface.md)から、_オーディエンス作成_ [&#x200B; スキル &#x200B;](./skills.md)が、ガイド付きの会話を通じてユーザーリストを作成、適応、編集します。
