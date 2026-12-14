@@ -18,7 +18,7 @@ ht-degree: 2%
 
 ## プログラム詳細 {#program-details}
 
-参加するお客様は、[ プログラム条件](#program-terms)に従って、アクセスがプロビジョニングされた日から[!DNL Adobe Marketo Optimizer]への90日間のアクセスを受け取ります。
+参加するお客様は、[&#x200B; プログラム条件](#program-terms)に従って、アクセスがプロビジョニングされた日から[!DNL Adobe Marketo Optimizer]への90日間のアクセスを受け取ります。
 
 プログラムの期間中、参加者は以下を受け取ります。
 
@@ -64,7 +64,7 @@ Adobeは、招待状とオンボーディング手順を使用して、対象と
 
 ### 権限 {#permissions}
 
-ユーザーの管理とそのアクセスについて詳しくは、[ ユーザーの管理と権限](./start/user-management.md)を参照してください。
+ユーザーの管理とそのアクセスについて詳しくは、[&#x200B; ユーザーの管理と権限](./start/user-management.md)を参照してください。
 
 ### 週単位の勤務時間に参加 {#office-hours}
 
@@ -114,7 +114,7 @@ Adobeは、招待状とオンボーディング手順を使用して、対象と
 
 **アクセスできる期間はどれくらいですか？**
 
-アクセスは、[ プログラム条件](#program-terms)に従って、プロビジョニングされた日から最大90日間続きます。
+アクセスは、[&#x200B; プログラム条件](#program-terms)に従って、プロビジョニングされた日から最大90日間続きます。
 
 **90日後はどうなりますか？**
 
@@ -129,7 +129,7 @@ Adobeは、招待状とオンボーディング手順を使用して、対象と
 
 **Lighthouse プログラムには[!DNL CX Enterprise]個のAI クレジットが含まれていますか？**
 
-いいえ。 このプログラムには、[!DNL Marketo Optimizer]の[!DNL Coworker]のAI クレジットのみが含まれており、Lighthouse プログラム中に使用されます。 参加には、[!DNL CX Enterprise]個のAI クレジットまたは[!DNL CX Enterprise Coworker]個のクレジットに対する使用権限が含まれていないか、または暗示されていません。 [ プログラムの使用権限](#program-entitlements)を参照してください。
+いいえ。 このプログラムには、[!DNL Marketo Optimizer]の[!DNL Coworker]のAI クレジットのみが含まれており、Lighthouse プログラム中に使用されます。 参加には、[!DNL CX Enterprise]個のAI クレジットまたは[!DNL CX Enterprise Coworker]個のクレジットに対する使用権限が含まれていないか、または暗示されていません。 [&#x200B; プログラムの使用権限](#program-entitlements)を参照してください。
 
 **誰に質問しますか？**
 
