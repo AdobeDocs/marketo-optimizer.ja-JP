@@ -3,9 +3,9 @@ title: Marketo Optimizer Lighthouse Program
 description: Adobe Marketo Optimizer Lighthouse プログラムの資格、アクセス、使用権限、条件について説明します。
 index: false
 hide: true
-source-git-commit: 8ba4f440c4ff84e63763543227ca1842450cc1a7
+source-git-commit: 848af151a9f1069cd314ba16ed920b5c11e91a53
 workflow-type: tm+mt
-source-wordcount: '700'
+source-wordcount: '777'
 ht-degree: 2%
 ---
 # [!DNL Marketo Optimizer] Lighthouse プログラム
@@ -22,7 +22,7 @@ ht-degree: 2%
 
 プログラムの期間中、参加者は以下を受け取ります。
 
-* 自分の[!DNL Marketo Engage]環境の[!DNL Adobe Marketo Optimizer]にアクセスします。
+* 自分の[!DNL Marketo Engage]環境の[!DNL Marketo Optimizer]にアクセスします。
 * Adobeチームの週次オフィス時間。
 * ガイダンスとアップデートによるプログラムコミュニケーション。
 
@@ -30,12 +30,20 @@ ht-degree: 2%
 
 ### プログラムの使用権限 {#program-entitlements}
 
+以下の使用権限は、Lighthouse プログラムにのみ適用されます。
+
 | 項目 | 配分 |
 | --- | --- |
-| AI クレジット | 500,000 |
+| [!DNL Marketo Optimizer]の[!DNL Coworker]のAI クレジット | 500,000 |
 | アセット制作 | 電子メールを除く、カテゴリごとに最大25個の一意のアセット（最大50） |
 | 機能 | 製品に含まれているすべての機能 |
 | プログラム期間 | 90 日 |
+
+>[!IMPORTANT]
+>
+>このプログラムのAI クレジットは、Lighthouse プログラム中[!DNL Marketo Optimizer]内の[!DNL Coworker]の使用にのみ適用されます。
+>
+>Lighthouse プログラムへの参加には、[!DNL CX Enterprise]個のAI クレジットまたは[!DNL CX Enterprise Coworker]個のクレジットの使用権限が含まれていないか、または暗黙的に含まれていません。
 
 アセット作成の制限は、次のカテゴリに適用されます。
 
@@ -118,6 +126,10 @@ Adobeは、招待状とオンボーディング手順を使用して、対象と
 **これには何か費用がかかりますか？**
 
 参加に購入は必要ありません。 プログラム後も引き続きアクセスするには、有料ライセンスが必要です。
+
+**Lighthouse プログラムには[!DNL CX Enterprise]個のAI クレジットが含まれていますか？**
+
+いいえ。 このプログラムには、[!DNL Marketo Optimizer]の[!DNL Coworker]のAI クレジットのみが含まれており、Lighthouse プログラム中に使用されます。 参加には、[!DNL CX Enterprise]個のAI クレジットまたは[!DNL CX Enterprise Coworker]個のクレジットに対する使用権限が含まれていないか、または暗示されていません。 [&#x200B; プログラムの使用権限](#program-entitlements)を参照してください。
 
 **誰に質問しますか？**
 
